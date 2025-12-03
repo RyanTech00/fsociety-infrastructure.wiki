@@ -32,7 +32,7 @@ Diagnostics > Authentication > Test RADIUS
 ### LDAP não responde
 ```bash
 # Testar Samba
-sudo samba-tool domain info 192.168.1. 10
+sudo samba-tool domain info 192.168.1.10
 
 # Verificar serviço
 sudo systemctl status samba-ad-dc
@@ -44,13 +44,13 @@ sudo journalctl -u samba-ad-dc -f
 ### FreeRADIUS falha autenticação
 ```bash
 # Testar localmente
-radtest user password 127.0.0. 1 0 testing123
+radtest user password 127.0.0.1 0 testing123
 
 # Ver logs
 sudo journalctl -u freeradius -f
 
 # Testar LDAP bind
-ldapsearch -x -H ldap://192. 168.1.10 -D "Administrator@fsociety. pt" -W -b "DC=fsociety,DC=pt"
+ldapsearch -x -H ldap://192.168.1.10 -D "Administrator@fsociety. pt" -W -b "DC=fsociety,DC=pt"
 ```
 
 ---
@@ -84,7 +84,7 @@ sudo journalctl -u zammad-websocket -f
 
 ### Tickets não atualizam em tempo real
 - Verificar proxy WebSocket no Nginx (/ws, /cable)
-- Certificar que `proxy_http_version 1. 1` está configurado
+- Certificar que `proxy_http_version 1.1` está configurado
 
 ---
 
@@ -126,7 +126,7 @@ sudo cscli metrics
 ### Falsos positivos
 ```bash
 # Remover decisão
-sudo cscli decisions delete --ip X.X.X. X
+sudo cscli decisions delete --ip X.X.X.X
 
 # Adicionar whitelist
 sudo cscli parsers install crowdsecurity/whitelists

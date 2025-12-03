@@ -11,7 +11,7 @@
 Sim! O projeto está sob licença MIT.  Podes usar, modificar e distribuir. 
 
 ### Qual o custo desta infraestrutura? 
-Todo o software utilizado é **open-source** e gratuito. O único custo é o hardware e o domínio. 
+Todo o software utilizado é **open-source** e gratuito, inclusive o domínio, que foi registado em dominios.pt aproveitando da promoção de 1 ano de domínio .pt gratuito. O único custo real é o hardware (que não foi um custo, pois um dos integrantes do grupo tinha uma máquina parada em casa). 
 
 ---
 
